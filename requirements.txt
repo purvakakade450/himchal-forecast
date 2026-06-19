@@ -1,0 +1,21 @@
+# Required to run the server (python run.py)
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+duckdb>=0.10.0
+numpy>=1.26.0
+scipy>=1.11.0
+h5py>=3.11.0
+python-multipart>=0.0.9
+pydantic>=2.6.0
+
+# Only needed for the ETL scripts (etl/process_forecast.py, village import,
+# etc.) — NOT required to run the server itself. Install separately if you
+# need to run those:
+#   pip install pandas>=2.2.0
+# If pandas fails to build from source on your machine (e.g. missing C/
+# Cython toolchain on Windows), the server will still run fine without it.
+# pandas>=2.2.0
+
+# Optional — only for real NetCDF ingestion:
+# xarray>=2024.1.0
+# netCDF4>=1.6.5

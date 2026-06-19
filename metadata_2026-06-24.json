@@ -1,0 +1,16 @@
+{
+  "valid_date": "2026-06-24",
+  "outputs": {
+    "downscaled_netcdf": "downscaled_rainfall_2026-06-24.nc",
+    "lowres_netcdf": "gfs_lowres_rainfall_2026-06-24.nc",
+    "comparison_png": "rainfall_comparison_2026-06-24.png"
+  },
+  "high_resolution_grid": {
+    "lat_count": 145,
+    "lon_count": 171
+  },
+  "low_resolution_grid": {
+    "lat_count": 57,
+    "lon_count": 69
+  }
+}
